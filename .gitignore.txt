@@ -1,0 +1,63 @@
+# Keil MDK 工程相关
+*.uvgui.*
+*.bak
+*.dep
+*.lst
+*.lnp
+*.obj
+*.o
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.scf
+*.crf
+*.d
+*.i
+*.sct
+*.tra
+*.txt
+*.plg
+*.htm
+*.lnk
+*.s
+*.src
+*.lst
+*.tmp
+*.tmp.*
+*.log
+*.dbg
+*.elf
+*.map
+*.sct
+*.ini
+*.jlink
+*.uvprojx.bak
+*.uvoptx.bak
+
+# 编译输出文件夹
+Output/
+Debug/
+Release/
+Listings/
+Objects/
+
+# STM32CubeMX 相关
+*.ioc.backup
+/.metadata
+/.project
+/.settings
+*.cproject
+*.project
+
+# VSCode 相关
+.vscode/
+.vs/
+
+# 其他临时文件
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
